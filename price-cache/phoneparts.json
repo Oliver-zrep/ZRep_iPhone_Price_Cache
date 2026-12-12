@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": 1,
-  "updatedAt": "2026-12-11T02:43:03.605Z",
+  "updatedAt": "2026-12-12T02:43:04.624Z",
   "models": [
     {
       "name": "iPhone SE 2020",
@@ -1755,7 +1755,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 1775
+              "price": 1900
             }
           ]
         },
@@ -1776,12 +1776,12 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 1800
+              "price": 1900
             },
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 2200
+              "price": 1950
             }
           ]
         },
@@ -1807,7 +1807,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 2500
+              "price": 2100
             }
           ]
         }
@@ -2254,12 +2254,12 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 3900
+              "price": 4000
             },
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 4050
+              "price": 4150
             }
           ]
         },
@@ -2270,7 +2270,7 @@
             {
               "key": "slidt",
               "label": "Slidt",
-              "price": 1950
+              "price": 2050
             },
             {
               "key": "brugt",
@@ -2280,7 +2280,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 4350
+              "price": 4450
             },
             {
               "key": "perfekt",
