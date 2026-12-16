@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": 1,
-  "updatedAt": "2026-12-15T02:43:03.889Z",
+  "updatedAt": "2026-12-16T02:43:09.692Z",
   "models": [
     {
       "name": "iPhone SE 2020",
@@ -444,7 +444,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 1450
+              "price": 1500
             },
             {
               "key": "perfekt",
@@ -664,7 +664,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 1450
+              "price": 1500
             },
             {
               "key": "perfekt",
@@ -801,7 +801,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 1450
+              "price": 1500
             },
             {
               "key": "velholdt",
@@ -884,7 +884,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 2350
+              "price": 2400
             },
             {
               "key": "perfekt",
@@ -968,7 +968,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 1900
+              "price": 1950
             },
             {
               "key": "perfekt",
@@ -1079,7 +1079,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 1450
+              "price": 1500
             },
             {
               "key": "velholdt",
@@ -1136,7 +1136,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 2350
+              "price": 2400
             },
             {
               "key": "perfekt",
@@ -1194,7 +1194,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 2350
+              "price": 2400
             },
             {
               "key": "perfekt",
@@ -1267,7 +1267,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 2350
+              "price": 2400
             },
             {
               "key": "velholdt",
@@ -1393,7 +1393,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 2350
+              "price": 2400
             }
           ]
         },
@@ -1440,7 +1440,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 2400
+              "price": 2500
             },
             {
               "key": "perfekt",
@@ -1577,7 +1577,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 2400
+              "price": 2500
             },
             {
               "key": "velholdt",
@@ -1613,7 +1613,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 3250
+              "price": 3300
             }
           ]
         },
@@ -1634,7 +1634,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 3300
+              "price": 3400
             },
             {
               "key": "perfekt",
@@ -1697,7 +1697,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 3300
+              "price": 3400
             }
           ]
         },
@@ -1740,7 +1740,7 @@
             {
               "key": "slidt",
               "label": "Slidt",
-              "price": 900
+              "price": 850
             },
             {
               "key": "brugt",
@@ -1766,7 +1766,7 @@
             {
               "key": "slidt",
               "label": "Slidt",
-              "price": 1150
+              "price": 850
             },
             {
               "key": "brugt",
@@ -1792,7 +1792,7 @@
             {
               "key": "slidt",
               "label": "Slidt",
-              "price": 1200
+              "price": 900
             },
             {
               "key": "brugt",
@@ -1834,7 +1834,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 2850
+              "price": 2950
             },
             {
               "key": "perfekt",
@@ -1855,7 +1855,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 2800
+              "price": 2850
             },
             {
               "key": "velholdt",
@@ -1886,7 +1886,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 3400
+              "price": 3450
             },
             {
               "key": "perfekt",
@@ -2033,7 +2033,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 3750
+              "price": 3850
             }
           ]
         },
@@ -2049,7 +2049,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 3300
+              "price": 3400
             },
             {
               "key": "velholdt",
@@ -2059,7 +2059,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 4150
+              "price": 4200
             }
           ]
         },
@@ -2133,7 +2133,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 3750
+              "price": 3850
             },
             {
               "key": "velholdt",
@@ -2175,7 +2175,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 3600
+              "price": 3700
             }
           ]
         },
@@ -2196,7 +2196,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 3600
+              "price": 3700
             },
             {
               "key": "perfekt",
@@ -2228,7 +2228,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 3600
+              "price": 3700
             },
             {
               "key": "perfekt",
@@ -2285,7 +2285,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 4500
+              "price": 4600
             }
           ]
         }
@@ -2307,12 +2307,12 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 3850
+              "price": 3900
             },
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 4650
+              "price": 4750
             },
             {
               "key": "perfekt",
@@ -2343,7 +2343,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 5550
+              "price": 5650
             }
           ]
         },
@@ -2364,7 +2364,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 5700
+              "price": 5800
             },
             {
               "key": "perfekt",
@@ -2396,7 +2396,7 @@
             {
               "key": "velholdt",
               "label": "Velholdt",
-              "price": 5500
+              "price": 5550
             },
             {
               "key": "perfekt",
@@ -2417,7 +2417,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 5200
+              "price": 5250
             },
             {
               "key": "velholdt",
@@ -2427,7 +2427,7 @@
             {
               "key": "perfekt",
               "label": "Perfekt",
-              "price": 6700
+              "price": 6750
             }
           ]
         },
@@ -2469,7 +2469,7 @@
             {
               "key": "brugt",
               "label": "Brugt",
-              "price": 5650
+              "price": 5700
             },
             {
               "key": "velholdt",
